@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "knu-giving-cnn"
+version = "0.1.0"
+description = "기빙 학습공동체의 OpenCV·PyTorch 기반 CIFAR-10 CNN 이미지 분류 실습"
+requires-python = ">=3.12"
+dependencies = [
+  "torch>=2.5,<3",
+  "torchvision>=0.20,<1",
+  "opencv-python-headless>=4.10,<6",
+  "numpy>=1.26,<3",
+  "matplotlib>=3.9,<4",
+  "Pillow>=10,<14",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+
+[tool.setuptools.packages.find]
+include = ["giving_cnn*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
