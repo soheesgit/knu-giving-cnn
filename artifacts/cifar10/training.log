@@ -1,0 +1,10 @@
+Device: mps; training/validation/test = 45000/5000/10000
+Epoch 1/8: train loss=1.6104, acc=40.05%; val loss=1.2349, acc=55.52%; 8.0s
+Epoch 2/8: train loss=1.2746, acc=53.98%; val loss=1.0490, acc=62.68%; 6.3s
+Epoch 3/8: train loss=1.1382, acc=59.28%; val loss=0.9539, acc=66.70%; 6.3s
+Epoch 4/8: train loss=1.0536, acc=62.55%; val loss=0.8919, acc=67.38%; 6.4s
+Epoch 5/8: train loss=0.9907, acc=65.10%; val loss=0.7916, acc=71.76%; 6.4s
+Epoch 6/8: train loss=0.9271, acc=67.30%; val loss=0.7580, acc=72.92%; 6.5s
+Epoch 7/8: train loss=0.8919, acc=68.59%; val loss=0.7250, acc=73.86%; 6.5s
+Epoch 8/8: train loss=0.8661, acc=69.74%; val loss=0.7091, acc=74.70%; 6.4s
+Held-out test: accuracy=74.29%, loss=0.7284, n=10000; saved to artifacts/cifar10

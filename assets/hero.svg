@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+  <title id="title">Giving Vision Lab — CNN image classification</title>
+  <desc id="desc">KNU learning community project. Test accuracy 74.29 percent, 10,000 held-out test images, six tests passed.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1220"/><stop offset="1" stop-color="#122b39"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#72e5ce"/><stop offset="1" stop-color="#8ab7ff"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 H 0 V 28" fill="none" stroke="#9bc3d4" stroke-opacity="0.055"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="400" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="24" fill="url(#grid)"/>
+  <rect x="42" y="38" width="5" height="18" rx="2.5" fill="#72e5ce"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="52" fill="#a5becd" font-size="14" font-weight="700" letter-spacing="2.5">2026 KNU LEARNING COMMUNITY</text>
+    <text x="42" y="126" fill="#f4f9fc" font-size="52" font-weight="700" letter-spacing="-1">GIVING / VISION LAB</text>
+    <text x="44" y="166" fill="#aec3d0" font-size="20">CNN image classification, built from fundamentals.</text>
+    <g font-size="13" font-weight="700" fill="#dce9f1" text-anchor="middle">
+      <rect x="44" y="197" width="94" height="30" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="91" y="217">PyTorch</text>
+      <rect x="148" y="197" width="94" height="30" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="195" y="217">OpenCV</text>
+      <rect x="252" y="197" width="104" height="30" rx="15" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.12"/>
+      <text x="304" y="217">CIFAR-10</text>
+    </g>
+    <g transform="translate(854 81)">
+      <path d="M 35 79 H 77 M 142 79 H 184 M 249 79 H 291" stroke="url(#accent)" stroke-width="2" stroke-dasharray="4 5"/>
+      <rect x="0" y="45" width="42" height="68" rx="7" fill="#72e5ce" fill-opacity="0.12" stroke="#72e5ce"/>
+      <path d="M 8 58 H 34 M 8 72 H 34 M 8 86 H 34 M 8 100 H 34 M 13 52 V 106 M 27 52 V 106" stroke="#72e5ce" stroke-opacity="0.5"/>
+      <rect x="77" y="24" width="65" height="110" rx="10" fill="#72e5ce" fill-opacity="0.10" stroke="#72e5ce" stroke-opacity="0.8"/>
+      <rect x="184" y="36" width="65" height="86" rx="10" fill="#8ab7ff" fill-opacity="0.12" stroke="#8ab7ff" stroke-opacity="0.8"/>
+      <rect x="291" y="52" width="33" height="54" rx="7" fill="#8ab7ff" fill-opacity="0.14" stroke="#8ab7ff"/>
+      <g font-size="12" fill="#c5d8e4" text-anchor="middle">
+        <text x="21" y="156">INPUT</text>
+        <text x="110" y="156">CONV</text>
+        <text x="217" y="156">POOL</text>
+        <text x="308" y="156">10</text>
+      </g>
+    </g>
+    <path d="M 44 266 H 1236" stroke="#c9e7ef" stroke-opacity="0.15"/>
+    <g font-size="37" font-weight="700" fill="#f4f9fc">
+      <text x="44" y="323">74.29<tspan font-size="23" fill="#72e5ce">%</tspan></text>
+      <text x="454" y="323">10,000</text>
+      <text x="864" y="323">6 / 6</text>
+    </g>
+    <g font-size="14" fill="#a5becd" letter-spacing="0.5">
+      <text x="46" y="352">HELD-OUT TEST ACCURACY</text>
+      <text x="456" y="352">INDEPENDENT TEST IMAGES</text>
+      <text x="866" y="352">PIPELINE TESTS PASSED</text>
+    </g>
+  </g>
+</svg>

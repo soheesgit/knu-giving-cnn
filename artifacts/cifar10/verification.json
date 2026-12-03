@@ -1,0 +1,16 @@
+{
+  "pipeline_tests": {
+    "command": "python -m pytest -q",
+    "passed": 6,
+    "dataset_download_required": false
+  },
+  "cpu_checkpoint_evaluation": {
+    "samples": 10000,
+    "accuracy": 0.7429,
+    "loss": 0.7283581824302673
+  },
+  "file_and_dataset_index_inference_match": true,
+  "example_prediction": "cat",
+  "official_dataset_archive_md5": "c58f30108f718f92721af3b95e74349a",
+  "checkpoint_sha256": "788146f28359f114a6b931e320895320f32b7f0971feded0241737760a463083"
+}

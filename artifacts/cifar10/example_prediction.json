@@ -1,0 +1,18 @@
+{
+  "prediction": "cat",
+  "ground_truth": "cat",
+  "top3": [
+    {
+      "class": "cat",
+      "softmax_probability": 0.5360779762268066
+    },
+    {
+      "class": "dog",
+      "softmax_probability": 0.43254029750823975
+    },
+    {
+      "class": "bird",
+      "softmax_probability": 0.009117448702454567
+    }
+  ]
+}
